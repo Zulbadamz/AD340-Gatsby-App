@@ -47,3 +47,40 @@
 Deploy this starter with one click on [Netlify](https://app.netlify.com/signup):
 
 [<img src="https://www.netlify.com/img/deploy/button.svg" alt="Deploy to Netlify" />](https://app.netlify.com/start/deploy?repository=https://github.com/gatsbyjs/gatsby-starter-minimal)
+
+
+
+
+# My Gatsby Site
+
+This project is a basic Gatsby application created as part of a React frameworks assignment.  
+It demonstrates setting up and running a Gatsby project using the Gatsby CLI.
+
+## Technologies Used
+- Gatsby
+- React
+- JavaScript
+- Node.js
+- npm
+
+## Getting Started
+
+### Prerequisites
+Make sure you have the following installed:
+- Node.js (latest stable version)
+- npm
+
+### Installation and Running the App
+
+1. Navigate to the project directory:
+   ```bash
+   cd my-gatsby-site
+ 
+2. Start the development server:
+
+   npm run develop
+
+
+3. Open your browser and visit:
+
+   http://localhost:8000
